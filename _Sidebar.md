@@ -1,1 +1,1 @@
-![LOGO](https://github.com/JavaProgrammerLB/pythonchallenge/blob/master/icon/logo.jpg?raw=true)
+[![LOGO](https://github.com/JavaProgrammerLB/pythonchallenge/blob/master/icon/logo.jpg?raw=true)](http://www.pythonchallenge.com/)
